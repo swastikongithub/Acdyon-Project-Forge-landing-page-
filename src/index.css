@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0B0D10;
+  --color-brand-panel: #14171C;
+  --color-brand-border: #262B33;
+  --color-brand-accent: #FF6A3D;
+  --color-brand-glow: #C9491F;
+  --color-brand-syntax: #6E8CFF;
+  
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: #EDEDED;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
